@@ -1,0 +1,13 @@
+# Breaker Repair & Replacement
+
+Luxury, animated landing page targeting the keyword **"breaker repair"** (breaker repair replacement).
+
+## Files
+- `index.html` – main page (1000+ word SEO article, animated gold/blue premium theme, inline SVG illustrations plus optional photos with ALT text)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – sitemap for https://readyelectriclaelectrician.com/
+- `README.md` – this file
+
+## Deployment
+Upload all files to the website root so they are reachable at `/index.html`, `/robots.txt` and `/sitemap.xml`.
+Submit `https://readyelectriclaelectrician.com/sitemap.xml` in Google Search Console.
